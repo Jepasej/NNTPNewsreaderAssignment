@@ -1,0 +1,56 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NNTPNewsreader", "NNTPNewsreader\NNTPNewsreader.csproj", "{B998275C-0CD0-4D1F-91B0-F8FCD854F75A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NNTPNewsreaderTest", "NNTPNewsreaderTest\NNTPNewsreaderTest.csproj", "{0DFFEBC0-8240-4338-9B47-79F1676A3FBB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Spikes", "Spikes", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerConnectionSpike", "ServerConnection\ServerConnectionSpike.csproj", "{3AA4FD68-17B0-4B7C-9271-9B5BCD0A40EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthenticationSpike", "AuthenticationSpike\AuthenticationSpike.csproj", "{FED3B0BD-2875-4587-A4BB-9BB4D2EA9691}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DisplayGroupsSpike", "DisplayGroupsSpike\DisplayGroupsSpike.csproj", "{A810DD55-0A78-4DF5-86C6-4B80538CBA31}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B998275C-0CD0-4D1F-91B0-F8FCD854F75A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B998275C-0CD0-4D1F-91B0-F8FCD854F75A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B998275C-0CD0-4D1F-91B0-F8FCD854F75A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B998275C-0CD0-4D1F-91B0-F8FCD854F75A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0DFFEBC0-8240-4338-9B47-79F1676A3FBB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0DFFEBC0-8240-4338-9B47-79F1676A3FBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0DFFEBC0-8240-4338-9B47-79F1676A3FBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0DFFEBC0-8240-4338-9B47-79F1676A3FBB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3AA4FD68-17B0-4B7C-9271-9B5BCD0A40EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AA4FD68-17B0-4B7C-9271-9B5BCD0A40EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AA4FD68-17B0-4B7C-9271-9B5BCD0A40EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AA4FD68-17B0-4B7C-9271-9B5BCD0A40EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FED3B0BD-2875-4587-A4BB-9BB4D2EA9691}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FED3B0BD-2875-4587-A4BB-9BB4D2EA9691}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FED3B0BD-2875-4587-A4BB-9BB4D2EA9691}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FED3B0BD-2875-4587-A4BB-9BB4D2EA9691}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A810DD55-0A78-4DF5-86C6-4B80538CBA31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A810DD55-0A78-4DF5-86C6-4B80538CBA31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A810DD55-0A78-4DF5-86C6-4B80538CBA31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A810DD55-0A78-4DF5-86C6-4B80538CBA31}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3AA4FD68-17B0-4B7C-9271-9B5BCD0A40EF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{FED3B0BD-2875-4587-A4BB-9BB4D2EA9691} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{A810DD55-0A78-4DF5-86C6-4B80538CBA31} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ED2B51F9-4516-4EEF-88C2-0BB15589AE87}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,86 @@
+﻿<Window x:Class="NNTPNewsreader.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:NNTPNewsreader"
+        mc:Ignorable="d"
+        Title="MainWindow" 
+        WindowState="Maximized" 
+        WindowStyle="None">
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />     <!-- Main content area -->
+            <RowDefinition Height="Auto" />  <!-- Bottom user panel -->
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/> <!-- Left listboxes -->
+            <ColumnDefinition Width="*" />   <!-- Fill remaining space -->
+            <ColumnDefinition Width="Auto"/> <!-- Right scroll viewer -->
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Row="0" Grid.Column="0"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Top"
+                    Margin="5">
+
+            <ListBox x:Name="NewsgroupsBox" 
+                     Width="250"
+                     ItemsSource="{Binding Newsgroups}"
+                     SelectionChanged="GetNewsgroupArticles">
+            </ListBox>
+
+            <ListBox x:Name="ArticlesBox"
+                     Width="250"
+                     ItemsSource="{Binding Articles}"
+                     DisplayMemberPath="Value"
+                     SelectionChanged="GetArticleBody"
+                     >
+                
+            </ListBox>
+            
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="0" Grid.Column="1"
+                      Margin="5"
+                      >
+
+            <TextBlock x:Name="ArticleBox"
+                       TextWrapping="Wrap">
+            </TextBlock> 
+        
+        </ScrollViewer>
+        
+        
+        <StackPanel Grid.Row="1" Grid.ColumnSpan="3"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Bottom"
+                    Margin="5">
+            
+            <Label   Content="User: "
+                     x:Name="lblUsername"/>
+            
+            <TextBox Height="20"
+                     Width="80"
+                     x:Name="tbUsername"/>
+
+            <Label   Content="Password: "
+                     x:Name="lblPassword"/>
+            
+            <TextBox Height="20"
+                     Width="80"
+                     x:Name="tbPassword"/>
+
+            <Button  Content="Login"
+                     Height="20"
+                     Margin="10,0,0,0" 
+                     Click="Login"/>
+
+            <Label   Content="Logged in as: TODO.Should bind to username."/>
+        </StackPanel>
+    </Grid>
+</Window>
